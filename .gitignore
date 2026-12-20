@@ -1,0 +1,13 @@
+# ??????????????
+/*
+!/.gitignore
+!/wiki/
+!/journal/
+!/archive/
+!/README.md
+**/.env*
+**/*.local.*
+**/private/
+**/drafts/
+**/Thumbs.db
+**/.DS_Store
